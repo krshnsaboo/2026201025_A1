@@ -42,6 +42,13 @@ Compile the project from the repository root using:
 ```bash
 g++ -std=c++17 -Wall -Wextra main.cpp portal.cpp -o student-portal
 
+## Run
+
+After compilation, execute the generated program with:
+
+```bash
+./student-portal
+
 ## Project Structure
 
 ```text
