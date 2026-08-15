@@ -56,9 +56,25 @@ student-portal/
 ├── main.cpp
 ├── portal.cpp
 ├── portal.h
+├── Makefile
 ├── .gitignore
+├── .gitattributes
+├── LICENSE
 └── README.md
 ```
+
+## Git Workflow Demonstration
+
+This repository is used to demonstrate practical Git operations including:
+
+- Repository initialization and remote configuration.
+- Feature branch creation and merging.
+- File rename, move, deletion, and restoration.
+- Multiple parallel feature branches.
+- Stashing and reapplying unfinished changes.
+- Correcting Git mistakes using history-recovery tools.
+- Manual conflict resolution.
+- Creating an annotated release tag.
 
 ## Git Activity
 
