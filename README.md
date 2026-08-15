@@ -35,14 +35,12 @@ Clone the repository using its GitHub SSH URL and enter the project directory:
 git clone git@github.com:krshnsaboo/2026201025_A1.git
 cd 2026201025_A1
 
-## Build and Run
+## Build
+
+Compile the project from the repository root using:
 
 ```bash
 g++ -std=c++17 -Wall -Wextra main.cpp portal.cpp -o student-portal
-./student-portal
-```
-
-Enter any non-empty username and password when prompted.
 
 ## Project Structure
 
