@@ -1,6 +1,10 @@
 # Student Portal
 
-A small C++ command-line student portal used to demonstrate professional Git workflows.
+A small C++ command-line student portal used to demonstrate professional Git workflows, feature development, branching, merging, file operations, recovery, stashing, conflict resolution, and release tagging.
+
+## Project Objective
+
+This project is intentionally lightweight. The goal is to demonstrate practical Git concepts using a meaningful C++ codebase rather than to build a complete student portal application.
 
 ## Features
 
