@@ -1,3 +1,4 @@
+#include "dashboard.h"
 #include <iostream>
 #include <string>
 #include "portal.h"
