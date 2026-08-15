@@ -29,12 +29,11 @@ g++ --version
 
 ## Setup
 
-Clone the repository and enter the project directory:
+Clone the repository using its GitHub SSH URL and enter the project directory:
 
 ```bash
-git clone <GITHUB_REPOSITORY_URL>
-cd student-portal
-```
+git clone git@github.com:krshnsaboo/2026201025_A1.git
+cd 2026201025_A1
 
 ## Build and Run
 
