@@ -1,6 +1,10 @@
+#include "settings.h"
+#include "profile.h"
+#include "dashboard.h"
 #include <iostream>
 #include <string>
 #include "portal.h"
+#include "auth.h"
 
 int main() {
     Portal portal;
@@ -11,8 +15,9 @@ int main() {
         return 1;
     }
 
-    portal.showDashboard();
-    portal.showProfile();
-    portal.showSettings();
+    showDashboard();
+    showProfile();
+    showSettings();
+
     return 0;
 }
