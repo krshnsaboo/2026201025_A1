@@ -1,7 +1,7 @@
 CXX := g++
 CXXFLAGS := -std=c++17 -Wall -Wextra
 TARGET := student-portal
-SOURCES := main.cpp portal.cpp
+SOURCES := main.cpp portal.cpp auth.cpp
 
 all: $(TARGET)
 
