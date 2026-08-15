@@ -1,6 +1,7 @@
 #include <iostream>
 #include <string>
 #include "portal.h"
+#include "auth.h"
 
 int main() {
     Portal portal;
@@ -14,5 +15,6 @@ int main() {
     portal.showDashboard();
     portal.showProfile();
     portal.showSettings();
+
     return 0;
 }
