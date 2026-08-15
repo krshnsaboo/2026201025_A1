@@ -15,8 +15,17 @@ This project is intentionally lightweight. The goal is to demonstrate practical 
 
 ## Requirements
 
-- Git
-- A C++17-compatible compiler such as `g++`
+The following software is required to build and run the project:
+
+- Git for version control and repository management.
+- A C++17-compatible compiler such as `g++`.
+- A Linux or Unix-like environment with standard command-line tools.
+
+Verify the installations with:
+
+```bash
+git --version
+g++ --version
 
 ## Setup
 
