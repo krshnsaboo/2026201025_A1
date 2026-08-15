@@ -1,3 +1,4 @@
+#include "profile.h"
 #include "dashboard.h"
 #include <iostream>
 #include <string>
