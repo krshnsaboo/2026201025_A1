@@ -79,3 +79,7 @@ This repository is used to demonstrate practical Git operations including:
 ## Git Activity
 
 This repository demonstrates initialization, feature branching, merging, file operations, stashing, recovery using Git tools, conflict resolution, and annotated releases.
+
+## Git Recovery Workflow
+
+The repository demonstrates practical recovery operations including commit-message correction, moving misplaced commits, and reflog-based recovery.
