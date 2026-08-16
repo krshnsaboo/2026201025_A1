@@ -1,5 +1,5 @@
 #include "settings_feature.h"
 
 NotificationSettings defaultSettings() {
-    return {true, true};
+    return {true, true, true};
 }

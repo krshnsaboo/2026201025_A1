@@ -4,6 +4,9 @@
 struct NotificationSettings {
     bool emailNotifications;
     bool assignmentReminders;
+    bool attendanceAlerts;
 };
+
+NotificationSettings defaultSettings();
 
 #endif
