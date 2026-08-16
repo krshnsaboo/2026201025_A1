@@ -3,7 +3,7 @@
 #include "dashboard.h"
 #include <iostream>
 #include <string>
-#include "portal.h"
+#include "src/portal.h"
 #include "auth.h"
 
 int main() {
