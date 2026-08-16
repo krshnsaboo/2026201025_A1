@@ -9,4 +9,7 @@ struct StudentProfile {
     int semester;
 };
 
+StudentProfile createDefaultProfile();
+bool validSemester(int semester);
+
 #endif
