@@ -89,3 +89,7 @@ The repository demonstrates practical recovery operations including commit-messa
 The release should be tested with a clean working tree and a reproducible build before tagging.
 
 Release verification includes compiling with warnings enabled and executing the command-line portal successfully.
+
+## Conflict Demonstration
+
+This branch contains the conflict-demo version of the release documentation.
