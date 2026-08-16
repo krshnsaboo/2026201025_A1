@@ -92,4 +92,4 @@ Release verification includes compiling with warnings enabled and executing the 
 
 ## Conflict Demonstration
 
-This branch contains the conflict-demo version of the release documentation.
+This branch contains the main-branch version of the release documentation.
