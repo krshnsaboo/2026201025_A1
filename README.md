@@ -83,3 +83,7 @@ This repository demonstrates initialization, feature branching, merging, file op
 ## Git Recovery Workflow
 
 The repository demonstrates practical recovery operations including commit-message correction, moving misplaced commits, and reflog-based recovery.
+
+## Release Preparation
+
+The release should be tested with a clean working tree and a reproducible build before tagging.
