@@ -11,5 +11,6 @@ struct StudentProfile {
 
 StudentProfile createDefaultProfile();
 bool validSemester(int semester);
+std::string profileSummary(const StudentProfile& profile);
 
 #endif
