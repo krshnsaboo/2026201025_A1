@@ -26,7 +26,7 @@ Verify the installations with:
 ```bash
 git --version
 g++ --version
-
+```
 ## Setup
 
 Clone the repository using its GitHub SSH URL and enter the project directory:
@@ -34,6 +34,7 @@ Clone the repository using its GitHub SSH URL and enter the project directory:
 ```bash
 git clone git@github.com:krshnsaboo/2026201025_A1.git
 cd 2026201025_A1
+```
 
 ## Build
 
@@ -41,13 +42,14 @@ Compile the project from the repository root using:
 
 ```bash
 g++ -std=c++17 -Wall -Wextra main.cpp portal.cpp -o student-portal
-
+```
 ## Run
 
 After compilation, execute the generated program with:
 
 ```bash
 ./student-portal
+```
 
 ## Project Structure
 
